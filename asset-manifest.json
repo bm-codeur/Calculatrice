@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Calculatrice/static/css/main.307bdb1c.css",
+    "main.js": "/Calculatrice/static/js/main.76f16191.js",
+    "static/js/453.6efa0fc3.chunk.js": "/Calculatrice/static/js/453.6efa0fc3.chunk.js",
+    "index.html": "/Calculatrice/index.html",
+    "main.307bdb1c.css.map": "/Calculatrice/static/css/main.307bdb1c.css.map",
+    "main.76f16191.js.map": "/Calculatrice/static/js/main.76f16191.js.map",
+    "453.6efa0fc3.chunk.js.map": "/Calculatrice/static/js/453.6efa0fc3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.307bdb1c.css",
+    "static/js/main.76f16191.js"
+  ]
+}
